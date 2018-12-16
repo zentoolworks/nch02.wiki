@@ -1,4 +1,13 @@
-# Handhold Multi Axis CNC Controller & G Code Sender 
+# Handhold CNC Controller & G Code Sender 
+
+![enter image description here](https://media.zencnc.com/ZTWNCH02-3-qr.png)
+[Shop On Amazon](https://amzn.to/2BqBGzV)   
+
+Follow Us:
+[Reddit](https://www.reddit.com/user/zentoolworks)
+[Twitter](https://twitter.com/zentoolworks)
+[Instagram](https://www.instagram.com/zen_toolworks/)
+
 
 ![enter image description here](http://media.zencnc.com/HandholdController3.jpg)
 
@@ -10,9 +19,9 @@
  - 12-24V Power input, 1A
  - 3.5 inches TFT screen for DRO display
  - USB Key to transfer G-Code file to the device
- - Advanced GCode interpreting algorithm asure high performance and accuracy
- -  Large size GCode files are supported
- - Support starting GCode from specific line number
+ - Advanced G Code interpreting algorithm asure high performance and accuracy
+ -  Large size G Code files are supported
+ - Support starting G Code from specific line number
  - Homing, Go to zero, work piece origin position saving
  -  Backlash Support on all axis
  
@@ -35,7 +44,6 @@
  - STEP : Step Mode. axis can be jogged in predefined step size with arrow key
  - MPG :  MPG Mode, Operate the machine with Manual Pulse Generator
  - AUTO: Run G Code. Auto Status is showing when gcode file is processing
- - 
 
 # Wiring
 
@@ -44,4 +52,5 @@
 # Operations
 
 ## Jogging
+
 
