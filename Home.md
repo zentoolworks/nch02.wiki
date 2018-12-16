@@ -51,6 +51,36 @@ Follow Us:
 
 # Operations
 
+## Configuration
+
+ - Lead Screw Configuration
+ - Max Speed Configuration
+ - Acceleration Configuration
+ - Backlash Configuration
+ - Limit Switch Configuration
+ - Homing Configuration
+ - Probing Configuration
+ - Spindle Output Configuration
+ 
 ## Jogging
 
+## Setting Zero Position
 
+## Homing 
+
+## Probing
+
+## Limit Switches
+
+## Run GCode
+
+ - Load G Code File
+ - Set Original Position
+ - Test Run
+ - Pause Execution
+ - Resume Execution
+ - Cancel Execution
+ - Execute from specific line of G Code File
+ 
+
+# Demonstration Videos
